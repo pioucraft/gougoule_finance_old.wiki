@@ -1,1 +1,0 @@
-Here's a list of resources for contributing to hub-for-things
